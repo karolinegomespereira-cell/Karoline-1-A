@@ -1,1 +1,1 @@
-# Karoline-1-A
+# Karoline-1-A Olá,tenho 14 anos. Gosto de passar meu tempo jogando Roblox, que é um dos meus passatempos favoritos. Também adoro dormir e comer, porque isso me ajuda a descansar e aproveitar os momentos do dia. Sou uma pessoa simples e gosto de me divertir fazendo as coisas de que mais gosto.
